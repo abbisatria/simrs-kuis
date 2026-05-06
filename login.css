@@ -29,3 +29,17 @@ button {
     color: #FFF;
     padding: 12px;
 }
+.register-text {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: blue;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
