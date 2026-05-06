@@ -29,3 +29,14 @@ button {
     color: #FFF;
     padding: 12px;
 }
+
+.link {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.link a {
+   color: blue;
+   text-decoration: none;
+}
